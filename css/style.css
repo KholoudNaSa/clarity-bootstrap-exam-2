@@ -1,0 +1,139 @@
+/* Global Styles */
+body {
+    font-family: "Inter", sans-serif;
+}
+
+:root {
+    
+    
+    /* الاغمق */
+    --main-color: linear-gradient(135deg, #ea580c, #c2410c);
+    
+    
+/* الافتح */
+
+  --secondary-color: linear-gradient(135deg, #ff7c30, #e65100);
+}
+.main-color{
+    color: #F78332;
+}
+
+.secondary-color{
+    color: #7C2D12;
+    
+}
+
+
+.my-icon {
+    color: white;
+    background-color: var(--main-color);
+    width: 30px;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 5px;
+}
+.my-rocket{
+    color: var(--main-color);
+}
+
+
+.brand-color {
+    color: var(--main-color);
+}
+.bg-brand-color{
+
+
+    background: linear-gradient(135deg, #ea580c, #c2410c);
+}
+.my-btn {
+    background: linear-gradient(135deg, #ea580c, #c2410c);
+    color: white;
+    border-radius: 20px;
+    padding: 5px 15px;
+    border: none;
+}
+
+.my-second-btn{ 
+    background-color: #FFF8F0;
+    color:black;
+    border-radius: 20px;
+    padding: 5px 15px;
+    border: 1px gray solid;
+
+}
+
+.header-section{
+    background-color: #FFF8F0;
+}
+
+ .main-span{
+    background-color:#f7843233 ;
+    border-radius: 10px;
+    padding: 5px 10px;   
+    color: #ea580c;   
+}
+
+.header-content-right {
+  max-width: 520px;
+  padding: 16px;
+}
+
+.hero-frame {
+  border-radius: 28px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+  z-index: 1;
+}
+
+
+.hero-main-img {
+border-radius: 20px !important;
+  display: block;
+  object-fit: cover;
+}
+
+
+
+.my-i {
+  color: white;
+  border-radius: 14px;
+  z-index: 2;
+}
+
+.my-i-code {
+  width: 66px;
+  height: 66px;
+  top: -12px;
+  right: -12px;
+  background: linear-gradient(135deg, #ff7c30, #e65100);
+  box-shadow: 0 10px 22px rgba(230, 81, 0, 0.28);
+}
+
+.my-i-mobile {
+  width: 54px;
+  height: 54px;
+  bottom: -10px;
+  left: -10px;
+  background: linear-gradient(135deg, #ea580c, #c2410c);
+  box-shadow: 0 10px 20px rgba(194, 65, 12, 0.25);
+}
+
+
+
+
+.header-content-right img{
+    border: 20px #FFFFFF solid;
+    border-radius: 20px;
+}
+
+img{
+    border-radius: 20px;
+}
+
+.tilted-backdrop {
+  position: absolute;
+  inset: 14px;
+  background-color: #f4d5c4;
+  border-radius: 26px;
+  transform: rotate(3.5deg);
+  z-index: 0;
+}
